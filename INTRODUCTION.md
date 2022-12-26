@@ -2,7 +2,7 @@
 ## 'S' Division 2022-23
 ## Team 3
 
-Student's Information:
+### Student's Information:
 |Sl. No.|Roll No.|Student Name|Student SRN|
 |-------|--------|------------|-----------|
 |1|1929|Ayan N. Sayed|01FE22BEI058|
